@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Large raw genomics datasets (download separately from CCLE/GDSC2/TCGA/NCBI GEO)
+data/
+processed_data/
+*.tsv.gz
+*.txt.gz
+*.h5ad
+*.rds
+
+# OS / IDE
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
